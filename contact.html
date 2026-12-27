@@ -1,129 +1,291 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Connect | NETWORTH.DEV</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Stack+Sans+Notch:wght@200..700&display=swap" rel="stylesheet">
-<link rel="shortcut icon" href="pics/istockphoto-1211589340-612x612.jpg" type="image/x-icon">
-<style>
-/* ===== RESET ===== */
-*{margin:0;padding:0;box-sizing:border-box}
-body{
-    min-height:100vh;
-    background:
-        linear-gradient(rgba(0,0,0,.85),rgba(0,0,0,.85)),
-        url('pics/istockphoto-1514138928-640x640.avif') center/cover fixed;
-    font-family:system-ui,sans-serif;
-    color:whitesmoke;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-}
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0a0f" />
 
-/* ===== CONTAINER ===== */
-.wrapper{
-    width:100%;
-    max-width:520px;
-    padding:40px 20px;
-    text-align:center;
-    backdrop-filter:blur(12px);
-    border:1px solid #333;
-    border-radius:20px;
-    box-shadow:0 0 30px rgba(129,74,200,.2);
-}
+  <!-- SEO -->
+  <title>Contact | NETWORTH.DEV — Let's Build Something Powerful</title>
+  <meta name="description" content="Get in touch with NETWORTH.DEV. Email, WhatsApp, LinkedIn, GitHub and more — let's build your next web project." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://networthdev.netlify.app/contact.html" />
 
-/* ===== BRAND ===== */
-.logo{
-    font-family:"Stack Sans Notch",sans-serif;
-    font-size:2.2rem;
-    margin-bottom:10px;
-    background:linear-gradient(60deg,whitesmoke,#814ac8);
-    -webkit-background-clip:text;
-    color:transparent;
-    text-shadow:0 0 15px #814ac8;
-}
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact | NETWORTH.DEV" />
+  <meta property="og:description" content="Let's build something powerful together." />
+  <meta property="og:url" content="https://networthdev.netlify.app/contact.html" />
 
-.tagline{
-    font-family:"Caveat",cursive;
-    font-size:1.3rem;
-    margin-bottom:30px;
-    color:#ccc;
-}
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
-/* ===== LINKS ===== */
-.link{
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    height:55px;
-    margin:15px 0;
-    border-radius:12px;
-    font-weight:bold;
-    text-decoration:none;
-    color:whitesmoke;
-    border:1px solid #444;
-    background:linear-gradient(120deg,black,#1a1a1a);
-    transition:.3s;
-}
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: #07070c;
+      color: #e8e8f0;
+      min-height: 100vh;
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
 
-.link:hover{
-    transform:translateY(-3px);
-    border-color:#814ac8;
-    box-shadow:0 0 15px rgba(129,74,200,.4);
-}
+    :root {
+      --bg: #07070c;
+      --bg-elev: #0f0f18;
+      --bg-glass: rgba(20, 20, 35, 0.55);
+      --border: rgba(160, 120, 255, 0.12);
+      --border-hover: rgba(160, 120, 255, 0.35);
+      --text: #e8e8f0;
+      --text-dim: #9a9ab0;
+      --accent: #a78bfa;
+      --accent-2: #7c3aed;
+      --gradient: linear-gradient(135deg, #a78bfa 0%, #7c3aed 50%, #5b21b6 100%);
+      --radius: 16px;
+      --max-w: 900px;
+    }
 
-/* PRIMARY CTA */
-.link.primary{
-    background:linear-gradient(120deg,#814ac8,black);
-    border:none;
-}
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(circle at 30% 20%, rgba(124, 58, 237, 0.2), transparent 55%),
+        radial-gradient(circle at 70% 80%, rgba(167, 139, 250, 0.12), transparent 60%);
+      pointer-events: none;
+      z-index: 0;
+    }
 
-/* ===== FOOTER ===== */
-.footer{
-    margin-top:30px;
-    font-size:.85rem;
-    color:#777;
-}
+    /* NAV */
+    .nav {
+      position: fixed; top: 0; left: 0; right: 0;
+      z-index: 100;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background: rgba(7, 7, 12, 0.7);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      font-weight: 800;
+      font-size: 1.25rem;
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .back-link {
+      font-size: 0.9rem;
+      color: var(--text-dim);
+      transition: color 0.2s;
+    }
+    .back-link:hover { color: var(--accent); }
 
-/* ===== TV / LARGE SCREEN ===== */
-@media(min-width:1600px){
-    .wrapper{max-width:680px}
-    .logo{font-size:3rem}
-    .link{height:65px;font-size:1.1rem}
-}
-</style>
+    /* MAIN */
+    main {
+      position: relative;
+      z-index: 1;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 7rem 1.5rem 4rem;
+    }
+    .contact-card {
+      max-width: 600px;
+      width: 100%;
+      background: var(--bg-glass);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 3rem 2.5rem;
+      backdrop-filter: blur(14px);
+      text-align: center;
+    }
+    .contact-card h1 {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+    .contact-card h1 .gradient {
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .contact-card .subtitle {
+      color: var(--text-dim);
+      margin-bottom: 2.5rem;
+    }
+
+    .contact-list {
+      list-style: none;
+      display: grid;
+      gap: 0.75rem;
+      text-align: left;
+    }
+    .contact-list a {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem 1.25rem;
+      background: rgba(15, 15, 24, 0.6);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      transition: all 0.25s ease;
+      font-weight: 500;
+    }
+    .contact-list a:hover {
+      border-color: var(--border-hover);
+      transform: translateX(4px);
+      background: rgba(30, 30, 50, 0.7);
+    }
+    .contact-list .icon {
+      font-size: 1.25rem;
+      width: 28px;
+      text-align: center;
+    }
+    .contact-list .label {
+      color: var(--text-dim);
+      font-size: 0.85rem;
+      font-weight: 400;
+    }
+    .contact-list .row {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    /* FOOTER */
+    footer {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding: 2rem 1.5rem;
+      color: var(--text-dim);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    @media (max-width: 480px) {
+      .contact-card { padding: 2rem 1.25rem; }
+    }
+    @media (min-width: 1920px) { .contact-card { padding: 4rem 3rem; } }
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
 </head>
-
 <body>
 
-<div class="wrapper">
-
-    <div class="logo">NETWORTH.DEV</div>
-    <div class="tagline">Let’s build something powerful.</div>
-
-    <!-- CONTACT LINKS -->
-    <a href="mailto:perpj339@gmail.com" class="link primary">📧 Email Me</a>
-    <a href="https://wa.me/Number not found" class="link">💬 WhatsApp</a>
-
-    <!-- SOCIAL MEDIA -->
-    <a href="https://networthdev.netlify.app/" class="link">🌍 Portfolio Website</a>
-    <a href="#" class="link">🐦 Twitter / X</a>
-    <a href="https://www.instagram.com/networth_dev/" class="link">📸 Instagram</a>
-    <a href="#" class="link">💼 LinkedIn</a>
-    <a href="https://github.com/httpsd3v" class="link">💻 GitHub</a>
-
-    <div class="footer">
-        © 2025 NETWORTH.DEV — All Rights Reserved
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">NETWORTH.DEV</a>
+      <a href="index.html" class="back-link">← Back to home</a>
     </div>
+  </nav>
 
-</div>
+  <main>
+    <div class="contact-card reveal">
+      <h1>Let's build something <span class="gradient">powerful.</span></h1>
+      <p class="subtitle">Reach out through any channel below.</p>
 
+      <ul class="contact-list">
+        <li>
+          <a href="mailto:perpj339@gmail.com">
+            <span class="icon">📧</span>
+            <span class="row">
+              <span>Email Me</span>
+              <span class="label">perpj339@gmail.com</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a href="https://wa.me/Number not found" target="_blank" rel="noopener">
+            <span class="icon">💬</span>
+            <span class="row">
+              <span>WhatsApp</span>
+              <span class="label">Chat directly</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a href="https://networthdev.netlify.app/" target="_blank" rel="noopener">
+            <span class="icon">🌍</span>
+            <span class="row">
+              <span>Portfolio Website</span>
+              <span class="label">networthdev.netlify.app</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/networth_dev/" target="_blank" rel="noopener">
+            <span class="icon">📸</span>
+            <span class="row">
+              <span>Instagram</span>
+              <span class="label">@networth_dev</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/httpsd3v" target="_blank" rel="noopener">
+            <span class="icon">💻</span>
+            <span class="row">
+              <span>GitHub</span>
+              <span class="label">github.com/httpsd3v</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a href="#" aria-label="Twitter / X (coming soon)">
+            <span class="icon">🐦</span>
+            <span class="row">
+              <span>Twitter / X</span>
+              <span class="label">Coming soon</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a href="#" aria-label="LinkedIn (coming soon)">
+            <span class="icon">💼</span>
+            <span class="row">
+              <span>LinkedIn</span>
+              <span class="label">Coming soon</span>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>© 2025 NETWORTH.DEV — All Rights Reserved</footer>
+
+  <script>
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+  </script>
 </body>
 </html>
-
-
-
-
